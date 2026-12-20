@@ -3,9 +3,9 @@
     "zotero-ocr@bib.uni-mannheim.de": {
       "updates": [
         {
-          "version": "0.9.7",
-          "update_link": "https://github.com/UB-Mannheim/zotero-ocr/releases/download/0.9.7/zotero-ocr-0.9.7.xpi",
-          "update_hash": "sha256:89da10d26977a5e316d1264b31bf934fc7e72c02786a796a28f45d8d705aae38",
+          "version": "0.9.7.1",
+          "update_link": "https://github.com/UB-Mannheim/zotero-ocr/releases/download/0.9.7.1/zotero-ocr-0.9.7.1.xpi",
+          "update_hash": "sha256:a43a7e16ef6c1f188dded6685692d019771b6abe1361271d5a168449f9500fbe",
           "applications": {
             "gecko": {
               "strict_min_version": "60.0"

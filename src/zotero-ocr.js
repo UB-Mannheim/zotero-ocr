@@ -756,12 +756,6 @@ ZoteroOCR = {
                 if (item.isAttachment()) {
                     if (item.isFileAttachment() && item.attachmentContentType == 'application/pdf') {
                         pdfItem = item;
-                        // if the PDF has no parent item, there is no reasonable place to attach the output files
-                        // => create an empty parent item to keep things tidy
-                        if (pdfItem.isTopLevelItem()) {
-                            await Zotero.getActiveZoteroPane().createEmptyParent(pdfItem);
-                        }
-                        item = Zotero.Items.get(item.parentItemID);
                     } else {
                         window.alert(await L10n.get("ocr-not-pdf"));
                         continue;
@@ -780,7 +774,23 @@ ZoteroOCR = {
                     pdfItem = pdfAttachments[0];
                 }
 
-                let pdf = pdfItem.getFilePath();
+                // The file may not have been downloaded yet (e.g. if files are synced
+                // as needed), or it may have been moved or deleted
+                let pdf = await pdfItem.getFilePathAsync();
+                if (!pdf) {
+                    window.alert(await L10n.get("ocr-file-missing", { filename: pdfItem.attachmentFilename }));
+                    continue;
+                }
+
+                if (item === pdfItem) {
+                    // if the PDF has no parent item, there is no reasonable place to attach the output files
+                    // => create an empty parent item to keep things tidy
+                    if (pdfItem.isTopLevelItem()) {
+                        await Zotero.getActiveZoteroPane().createEmptyParent(pdfItem);
+                    }
+                    item = Zotero.Items.get(pdfItem.parentItemID);
+                }
+
                 let baseKey = pdfItem.key;
                 let baseTitle = pdfItem.getDisplayTitle();
                 let dir = PathUtils.parent(pdf);

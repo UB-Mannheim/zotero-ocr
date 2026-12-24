@@ -57,6 +57,7 @@ ocr-executable-not-found = No { $program } executable found, last check: { $path
 ocr-not-pdf = Item is an attachment but not PDF and will be ignored.
 ocr-no-pdf = No PDF found for the selected item.
 ocr-multiple-pdfs = There are several PDFs attached to this item. Only the first one will be processed.
+ocr-file-missing = The file “{ $filename }” was not found on this computer. If it has not been downloaded yet, open the attachment in Zotero once, then run OCR again.
 ocr-progress-initializing = Initializing...
 ocr-progress-extracting = Extracting pages...
 ocr-progress-extracting-page = Extracting page { $page } of { $total }

@@ -57,6 +57,7 @@ ocr-executable-not-found = Aucun exécutable { $program } trouvé, dernier empla
 ocr-not-pdf = Le document est un fichier joint mais pas un PDF, il sera ignoré.
 ocr-no-pdf = Aucun PDF trouvé pour le document sélectionné.
 ocr-multiple-pdfs = Plusieurs PDFs sont joints à ce document. Seul le premier sera traité.
+ocr-file-missing = Le fichier « { $filename } » est introuvable sur cet ordinateur. S’il n’a pas encore été téléchargé, ouvrez une fois la pièce jointe dans Zotero, puis relancez l’OCR.
 ocr-progress-initializing = Initialisation...
 ocr-progress-extracting = Extraction des pages...
 ocr-progress-extracting-page = Extraction de la page { $page } sur { $total }

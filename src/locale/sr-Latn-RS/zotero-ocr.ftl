@@ -57,6 +57,7 @@ ocr-executable-not-found = Program { $program } nije pronađen, poslednja prover
 ocr-not-pdf = Stavka je prilog, ali nije PDF i biće preskočena.
 ocr-no-pdf = Za izabranu stavku nije pronađen PDF.
 ocr-multiple-pdfs = Uz ovu stavku je priloženo više PDF-ova. Biće obrađen samo prvi.
+ocr-file-missing = Datoteka „{ $filename }” nije pronađena na ovom računaru. Ako još nije preuzeta, otvorite prilog jednom u Zoteru, pa ponovo pokrenite OCR.
 ocr-progress-initializing = Pokretanje...
 ocr-progress-extracting = Izdvajanje stranica...
 ocr-progress-extracting-page = Izdvajanje stranice { $page } od { $total }
